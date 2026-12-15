@@ -1,0 +1,21 @@
+# Local secrets and private data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+private/
+exports/
+backups/
+node_modules/
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
