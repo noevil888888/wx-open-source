@@ -2,15 +2,20 @@
 
 [繁體中文](README.zh-TW.md) · [Project registry](projects/README.md) · [Roadmap](roadmap/README.md)
 
-WX Open Source is a collection of practical, community-oriented tools for AI agents, skills, MCP integrations, automation and developer productivity.
+Practical, community-oriented tools for AI agents, skills, MCP integrations, automation and developer productivity.
 
-## Status
+## Public review candidates
 
-V1.0 establishes the repository structure and contribution policies. No software project is released here yet. Candidate projects must pass the [admission checklist](docs/ADMISSION.md) before publication.
+| Project | Description | Status |
+|---|---|---|
+| [WX Knowledge Scanner](projects/wx-knowledge-assets/) | Read-only local and OneNote knowledge inventory, exact duplicate detection and reports | V1.0.0 candidate; six original unit tests passed |
+| [WX MCP Local](projects/wx-mcp-local/) | Windows tunnel management and experimental Stitch V1/V2 compatibility | Windows V1.1-derived candidate; runtime validation pending |
+
+No stable software release yet. See [admission checklist](docs/ADMISSION.md) and individual review notes.
 
 ## Areas
 
-- [Projects](projects/README.md): registry and released project links or directories.
+- [Projects](projects/README.md): registry and project links.
 - [Skills](skills/README.md): reusable agent workflows.
 - [MCP](mcp/README.md): tool integrations.
 - [Agents](agents/README.md): agent tooling.
@@ -19,8 +24,8 @@ V1.0 establishes the repository structure and contribution policies. No software
 
 ## Participate
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request. See [SECURITY.md](SECURITY.md) for vulnerability reporting.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
 ## License
 
-The repository's original content is licensed under [MIT](LICENSE). Independently linked or included third-party components retain their own applicable licenses and notices. Publication does not imply endorsement by any AI provider.
+Original content is licensed under [MIT](LICENSE). Third-party components retain applicable terms and notices. Publication does not imply endorsement by any AI provider.

@@ -1,0 +1,15 @@
+reports/
+scan_output/
+*.sqlite
+*.sqlite3
+*.db
+__pycache__/
+.venv/
+summary.json
+inventory.csv
+duplicates.csv
+binary_duplicates.csv
+resources.csv
+risks.csv
+errors.csv
+report.html

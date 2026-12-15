@@ -1,0 +1,10 @@
+settings.json
+*.clixml
+stitch.yaml
+*.log
+*.log.old
+*.lnk
+backup*/
+current.json
+candidate.json
+tunnel-client.exe
